@@ -1,4 +1,4 @@
-# Welcome to the KGG Book Club Wiki about "Demystifying OWL for the enterprise"!
+# Welcome to the KGG Book Club Wiki about "Ontology Engineering"!
 
 This club is for reading Deborah McGuiness’ and Elisa Kendall’s [Ontology Engineering](https://www.morganclaypool.com/doi/abs/10.2200/S00834ED1V01Y201802WBE018).  A discount code for purchasing the book is available when you sign up for the book club. 
 
@@ -10,7 +10,7 @@ This is a professional meeting, and it is expected that all attendees will compo
 
 ## The Club Wiki
 
-We will use this Wiki to manage content for the book club.  Each session has its own page, summarized in the [Schedule](https://github.com/KGConf/BookClub-OntologyEngineering/wiki/Home).  This is a wiki; we'd like all participants to contribute to it, including questions, answers, discussion points, etc. We want this to be a shared resource for the club. 
+We will use this Wiki to manage content for the book club.  Each session has its own page, summarized in the [Schedule](https://github.com/KGConf/BookClub-OntologyEngineering/wiki/Book-Club-Reading-Schedule).  This is a wiki; we'd like all participants to contribute to it, including questions, answers, discussion points, etc. We want this to be a shared resource for the club. 
 
 ### Contributing to the Wiki
 
@@ -37,6 +37,8 @@ Prepare some questions for each session in advance. Use [git issues](https://git
 * Click on the "Submit new issue" button at the bottom right of the issue you just entered.
 * If you forgot to add a label, you can do so after submitting the issue
 * Create a separate issue for each question.  
+
+You can also write your question directly on the appropriate wiki page.
 
 ## Attending the Meetings
 
