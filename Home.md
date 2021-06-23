@@ -1,6 +1,6 @@
 # Welcome to the KGG Book Club Wiki about "Ontology Engineering"!
 
-This club is for reading Deborah McGuiness’ and Elisa Kendall’s [Ontology Engineering](https://www.morganclaypool.com/doi/abs/10.2200/S00834ED1V01Y201802WBE018).  A discount code for purchasing the book is available when you sign up for the book club. 
+This club is for reading Deborah McGuinness’ and Elisa Kendall’s [Ontology Engineering](https://www.morganclaypool.com/doi/abs/10.2200/S00834ED1V01Y201802WBE018).  A discount code for purchasing the book is available when you sign up for the book club. 
 
 This is a book club, not a class; the participants are expected to, well, participate.  This can mean asking questions, proposing answers, and participating in discussions.
 
