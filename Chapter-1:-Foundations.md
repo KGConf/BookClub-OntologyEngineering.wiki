@@ -12,3 +12,15 @@
 
 
 ## Meeting Minutes
+
+Notes : 
+
+* Knowledge Engineering (in the sense taken in this book) have some kind of logic
+* The application-focused ontology refers to the fact that you should scope your ontology and make sure you know which question(s) you are trying to answer and that you are actually answering them.
+* A "domain ontology" might be more general than an "industry ontology" which might be more business-focused. Though you might not need to make that distinction.
+* Hw it the ontology is used is very important to define how to build it.
+
+Other questions and answers:
+
+* What would you say is the best tech/platform to use to build an ontology?
+  * Elisa Kendall: That depends :).  Lots of people are using Protégé, which is decent for OWL ontologies, but not great if you have lots of ontologies that you are working with and need to integrate them.  It's one of the best tools for adding logic, though.  Top Braid and MOBI are also fairly widely used - Top Braid is very good at dealing with multiple ontologies and putting revisions in the right namespace, for example, and has good support for SHACL, which is not as well supported in Protégé, but it doesn't have as much reasoning support.
