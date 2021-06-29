@@ -10,5 +10,8 @@ Ann Clark
 * Section 2.1, how familiar should an ontologist be with the ISO standards related to terminology, such as ISO 704:2009, and ISO 10241-1:2011?
 * Section 2.2, Modeling and Levels of Abstraction, the four layers proposed for a financial application, have either of the authors mapped these to the framework shown in figure 2.1? 
 
+Audrey Maldonado
+* Section 2.3, You mention here that it is recommended to re-use standardized, well-tested, and available ontologies whenever possible. This prompted me to look for a way to find existing ontologies. Is there a robust search tool or directory to find examples of well-tested ontologies that already exist? 
+
 
 ## Meeting Minutes
