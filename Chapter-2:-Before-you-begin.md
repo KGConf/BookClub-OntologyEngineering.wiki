@@ -6,4 +6,9 @@ Matthias Sesboüé
 * Section 2.4 in the model-centric perspectives, I am not sure I understand the second bullet (at the top of page 22). What do you mean by "passive" and "active" structure?
 * Section 2.7, language selection, can you give some examples of different languages and their specificities? 
 
+Ann Clark
+* Section 2.1, how familiar should an ontologist be with the ISO standards related to terminology, such as ISO 704:2009, and ISO 10241-1:2011?
+* Section 2.2, Modeling and Levels of Abstraction, the four layers proposed for a financial application, have either of the authors mapped these to the framework shown in figure 2.1? 
+
+
 ## Meeting Minutes
