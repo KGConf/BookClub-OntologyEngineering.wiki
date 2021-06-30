@@ -28,12 +28,11 @@ It is indeed recommended to re-use standardized, well-tested, and available onto
 
 Here are some websites where you can search for ontologies:
 
-* [](https://www.researchgate.net/post/What_is_your_favorite_search_engine_to_find_ontologies)
-* [](https://protegewiki.stanford.edu/wiki/Protege_Ontology_Library)
-* [](https://schemapedia.com/)
-* [](https://www.lod-cloud.net/#)
-* [](https://lov.linkeddata.es/dataset/lov)
-
+* [What is your favourite search engine to find ontologies?](https://www.researchgate.net/post/What_is_your_favorite_search_engine_to_find_ontologies) Research Gate thread
+* [Protege Ontology Library](https://protegewiki.stanford.edu/wiki/Protege_Ontology_Library)
+* [schemapedia.com](https://schemapedia.com/)
+* [Linked Open Data Cloud](https://www.lod-cloud.net/#)
+* [Linked Open Vocabularies](https://lov.linkeddata.es/dataset/lov)
 
 Here are some tools you can use to check to quality of ontologies:
 
