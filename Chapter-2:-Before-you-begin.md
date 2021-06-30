@@ -3,7 +3,7 @@
 Matthias Sesboüé
 
 * Can you give an example of how to proceed when we want to reuse only a sub-part of an ontology (or of a module of an ontology). Should we manually extract the part of interest or recreate our own definitions?
-* Section 2.4 in the model-centric perspectives, I am not sure I understand the second bullet (at the top of page 22). What do you mean by "passive" and "active" structure?
+* Section 2.4 in the model-centric perspectives, I am not sure I understand the second bullet (at the top of page 22). What do you mean by "passive" and "active" structures?
 * Section 2.7, language selection, can you give some examples of different languages and their specificities? 
 
 Ann Clark
@@ -17,3 +17,30 @@ Larry Swanson
 * Near the end of the first paragraph on page 19 you use the word "actors" in a way that's not entirely clear to me. Can you elaborate? The full sentence reads "Information elements should be represented as actors in those use cases."
 
 ## Meeting Minutes
+
+An oncologist should be aware of the existence of ISO standards related to terminology, such as ISO 704:2009, and ISO 10241-1:2011. The real challenge for an ontology engineering project is to get people, stakeholders, to agree on HOW to define and build descriptions. You can refer to those standards to solve any contentious. Whatever you chose to go with, what is very important is that people have the same way of defining things. 
+
+It is indeed recommended to re-use standardized, well-tested, and available ontologies whenever possible. Fortunately and, unfortunately as well, places to search and find ontologies are more and more everywhere. Some are focusing on metadata, others on a specific domain description, and others on actual instances. The main issue is to assess the quality of an ontology before using it. There is no standard way to assess the quality of an ontology. This quality check is made using rules of thumbs such as:
+
+* Looking at the author's or organization's reputation
+* checking for logical consistencies
+* running some self-defined hygiene tests
+
+Here are some websites where you can search for ontologies:
+
+* [](https://www.researchgate.net/post/What_is_your_favorite_search_engine_to_find_ontologies)
+* [](https://protegewiki.stanford.edu/wiki/Protege_Ontology_Library)
+* [](https://schemapedia.com/)
+* [](https://www.lod-cloud.net/#)
+* [](https://lov.linkeddata.es/dataset/lov)
+
+
+Here are some tools you can use to check to quality of ontologies:
+
+* [OOPS! OntOlogy Pitfall Scanner!](http://oops.linkeddata.es/)
+* [Chimæra software](http://www.ksl.stanford.edu/software/chimaera/)
+* [OntoDebug Protégé plugin](http://isbi.aau.at/ontodebug/plugin)
+* [EDM council GitHub](https://github.com/edmcouncil):
+  * [rdf-toolkit](https://github.com/edmcouncil/rdf-toolkit)
+  * [ontology-publisher](https://github.com/edmcouncil/ontology-publisher)
+  * And I think there should a research paper coming soon
