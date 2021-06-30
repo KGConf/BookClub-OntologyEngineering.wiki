@@ -14,6 +14,6 @@ Audrey Maldonado
 * Section 2.3, You mention here that it is recommended to re-use standardized, well-tested, and available ontologies whenever possible. This prompted me to look for a way to find existing ontologies. Is there a robust search tool or directory to find examples of well-tested ontologies that already exist? 
 
 Larry Swanson
-* Near the end of the first paragraph on page 19 you use the word "actors" in a way that's not entirely clear to me. Can you elaborate?
+* Near the end of the first paragraph on page 19 you use the word "actors" in a way that's not entirely clear to me. Can you elaborate? The full sentence reads "Information elements should be represented as actors in those use cases."
 
 ## Meeting Minutes
