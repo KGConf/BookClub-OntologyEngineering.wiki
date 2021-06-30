@@ -43,3 +43,21 @@ Here are some tools you can use to check to quality of ontologies:
   * [rdf-toolkit](https://github.com/edmcouncil/rdf-toolkit)
   * [ontology-publisher](https://github.com/edmcouncil/ontology-publisher)
   * And I think there should a research paper coming soon
+
+Some languages to define ontologies:
+
+* [Common Logic](https://en.wikipedia.org/wiki/Common_Logic) is an ISO standard and first-order logic-based language
+* [OWL2](https://www.w3.org/TR/2012/REC-owl2-overview-20121211/) is a W3C standard and description logic-based language
+
+Some links about ontology modelling patterns:
+
+* [Semantic Web Best Practices and Deployment Working Group](https://www.w3.org/2001/sw/BestPractices/)
+* [Ontology Design Patterns wiki](http://ontologydesignpatterns.org/wiki/Main_Page)
+* [Defining N-ary Relations on the Semantic Web W3C working group note](https://www.w3.org/TR/swbp-n-aryRelations/)
+
+Some other links:
+
+* [Distributed Ontology, Model, and Specification Language](https://www.omg.org/spec/DOL/)
+* [MOF to RDF Mapping](https://www.omg.org/spec/MOF2RDF/)
+* [A Categorical Approach to Ontology Alignment (research paper)](http://ceur-ws.org/Vol-1317/om2014_Tpaper1.pdf)
+* [The Semantic Data Dictionary - An Approach for Describing and Annotating Data (research paper)](https://pubmed.ncbi.nlm.nih.gov/33103120/)
