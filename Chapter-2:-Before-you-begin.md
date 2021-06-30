@@ -55,6 +55,11 @@ Some links about ontology modelling patterns:
 * [Ontology Design Patterns wiki](http://ontologydesignpatterns.org/wiki/Main_Page)
 * [Defining N-ary Relations on the Semantic Web W3C working group note](https://www.w3.org/TR/swbp-n-aryRelations/)
 
+About transforming relational data to RDF:
+
+* Logical Models to Ontologies is doable but Physical (Relational) Models to Ontologies is not doable.
+Physical (Relational) Models are what the schema is derived from. So this means schema to Ontology is not doable.
+
 Some other links:
 
 * [Distributed Ontology, Model, and Specification Language](https://www.omg.org/spec/DOL/)
