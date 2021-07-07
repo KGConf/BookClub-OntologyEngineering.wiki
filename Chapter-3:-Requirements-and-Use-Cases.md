@@ -8,6 +8,9 @@ thanks
 
 Matthias
 
-* "The user stories should come from stakeholders in the project rather than from developers (or oncologists)" (3.1, page 28). It makes sense, though in practice stakeholders are not necessarily aware of this kind of use case approach and even less in the context of an ontology development project. Do you have some tips concerning how to get the stakeholders involved and extract the requirements from them?
+* "The user stories should come from stakeholders in the project rather than from developers (or ontologists)" (3.1, page 28). It makes sense, though in practice stakeholders are not necessarily aware of this kind of use case approach and even less in the context of an ontology development project. Do you have some tips concerning how to get the stakeholders involved and extract the requirements from them?
+
+Ann Clark
+* Do the use case and requirements gathering processes differ when you are working with top level vs mid level ontologies? If so, how?
 
 ## Meeting Minutes
