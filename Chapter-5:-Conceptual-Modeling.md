@@ -16,4 +16,10 @@ Ch. 5 overall: Is a directed graph the optimal way to visualize an ontology rega
 
 (Mel McCrea) (...Not in the last chapter) but, does the reasoner affect in any way how we can model the ontology? 
 
+(Louie Rumanes, 5.7, 5.8) Are there rules of thumb for deciding between adding a property to a class description (Wine.color) and creating separate classes (Red Wine, White Wine, Rose Wine)?
+
+(Louie Rumanes) How can causal relations be used in ontologies and can reasoners be used for causal chaining?
+
+(Louie Rumanes) How and why are rule languages like Datalog, Spin and to some extent SHACL used in ontology design?  Are they extensions for reasoner capabilities or do they ust make complex relationships more explicit and easier to understand? 
+
 ## Meeting Minutes
