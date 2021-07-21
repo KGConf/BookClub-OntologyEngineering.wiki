@@ -8,5 +8,8 @@ Another Section 5.3 - If I reuse only properties, but not the specific relations
 
 Ch. 5 overall: Is a directed graph the optimal way to visualize an ontology regardless of use case? Can you think of any use cases that would benefit from a different type of representation or visualization?
 
+(Marcus Noelke) Section 5.3: If FIBO is a basis but not all classes/properties are used in the project, what is the recommended practise to deal with the unused items? Leave it, delete it, in-activate it(if possible)? How to deal then with possible updates of the reused ontology?
+
+(Marcus Noelke) Section 5.3: If two upper ontologies are used (e.g. FIBO and ISO15926-14), what is the best way to deal with overlapping concepts? In this example the concepts "Aspect" and "Location" exist in both ontologies. Would you simply make the classes equivalent-to?
 
 ## Meeting Minutes
