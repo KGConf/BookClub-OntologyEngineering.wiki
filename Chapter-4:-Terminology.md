@@ -20,3 +20,10 @@
 * You usually have a limited amount of time with SMEs, you want to use it wisely
   * Use the "good enough" SME for most of the work and the top SME for the tricky questions
 * Getting access to SMEs might sometimes be easy, then the real challenge is to make them understand each other.
+
+Links shared during the session:
+
+* https://en.wikipedia.org/wiki/Business_architecture
+* https://github.com/edmcouncil/
+* https://www.businessarchitectureguild.org/
+* http://isbi.aau.at/ontodebug/
