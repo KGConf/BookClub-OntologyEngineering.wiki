@@ -12,4 +12,8 @@ Ch. 5 overall: Is a directed graph the optimal way to visualize an ontology rega
 
 (Marcus Noelke) Section 5.3: If two upper ontologies are used (e.g. FIBO and ISO15926-14), what is the best way to deal with overlapping concepts? In this example the concepts "Aspect" and "Location" exist in both ontologies. Would you simply make the classes equivalent-to?
 
+(Mel McCrea) is it possible to use any kind of data in model? foe example transactional data?
+
+(Mel McCrea) (...Not in the last chapter) but, does the reasoner affect in any way how we can model the ontology? 
+
 ## Meeting Minutes
